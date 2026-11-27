@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kimberly M. Cloud",
+      "hasCanvas": false,
+      "bodyTextLen": 341,
+      "bodyTextHash": "f376e68bce9045eb5db066cf0647ee71df0cc17e651207e743cba0eac7e1fc49",
+      "bodyTextPrefix": "THE KIMBERLY CLOUD SHOW Kimberly M. Cloud Host, veteran, and fou",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kimberly M. Cloud",
+      "hasCanvas": false,
+      "bodyTextLen": 341,
+      "bodyTextHash": "f376e68bce9045eb5db066cf0647ee71df0cc17e651207e743cba0eac7e1fc49",
+      "bodyTextPrefix": "THE KIMBERLY CLOUD SHOW Kimberly M. Cloud Host, veteran, and fou",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0e0c09;
+  --surface: #17140f;
+  --fg: #f6f1e8;
+  --muted: #b7aa98;
+  --gold: #c6a15b;
+  --line: #2e2820;
+  --lift: 0 12px 28px rgb(0 0 0 / 0.32);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f6f1e8;
+  --surface: #fffdf8;
+  --fg: #1c1610;
+  --muted: #6b5f52;
+  --gold: #7a5a24;
+  --line: #e3d6c4;
+  --lift: 0 12px 24px rgb(80 55 20 / 0.1);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-gold: var(--gold);
+  --color-line: var(--line);
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --shadow-lift: var(--lift);
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--bg);
+  }
+
+  h1 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
